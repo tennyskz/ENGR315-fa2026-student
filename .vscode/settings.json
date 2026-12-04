@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./Module 6 - Signal Processing/0 - Lecture Examples"
+    ]
+}
